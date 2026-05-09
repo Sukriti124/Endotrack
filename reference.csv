@@ -1,0 +1,9 @@
+Biomarker,Unit,Healthy_mean,Healthy_sd,Endo_mean,Endo_sd,Weight,Direction,Pathway_Notes
+miR-21,fold-change,1.0,0.3,3.8,0.8,0.18,up,"NF-kB / inflammation; miR-21 promotes cell survival by suppressing PTEN"
+miR-451,fold-change,1.0,0.25,0.35,0.1,0.12,down,"Cellular stress / oxidative damage marker; downregulated in endo"
+miR-141,fold-change,1.0,0.2,0.28,0.08,0.10,down,"EMT suppressor — decreased enables epithelial-mesenchymal transition"
+miR-200b,fold-change,1.0,0.2,0.30,0.09,0.10,down,"EMT suppressor — decreased enables ZEB1/ZEB2 activation"
+HMGB1,ng/mL,5.0,1.5,18.0,5.0,0.14,up,"DAMP; released during cellular damage; activates NF-kB via TLR4/RAGE"
+IL-6,pg/mL,4.0,1.5,22.0,7.0,0.14,up,"NF-kB cytokine; drives peritoneal inflammation in endometriosis"
+TNF-alpha,pg/mL,8.0,2.5,35.0,10.0,0.12,up,"NF-kB cytokine; promotes endometrial cell survival and adhesion"
+CA-125,U/mL,12.0,5.0,65.0,20.0,0.10,up,"Glycoprotein elevated in endometrial lesions; low specificity alone"
